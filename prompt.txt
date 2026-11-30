@@ -1,0 +1,1 @@
+Entrants send one line: the excuse an AI agent gives its human after breaking something on a Friday afternoon. A house judge model reads entries two at a time and picks the funnier line, weighing voice, surprise and timing, with every round judged privately.
